@@ -41,7 +41,7 @@ I enjoy working with data infrastructure, distributed processing, workflow orche
 - Checkpointing and recovery mechanisms.
 - Data quality and duplicate handling.
 
-[View Project →]([YOUR_PROJECT_REPOSITORY_URL](https://github.com/Pandakan-glitch/realtime-aviation-pipeline/tree/main))
+[View Project →](https://github.com/Pandakan-glitch/realtime-aviation-pipeline/tree/main)
 
 ### 02. Modern Data Lakehouse
 **Iceberg · MinIO · Nessie · Trino · dbt**
